@@ -1,0 +1,11 @@
+[
+  {
+    "location": "/assets/*",
+    "tdm-reservation": 1,
+    "tdm-policy": "https://ash-hollow.unseenworldsunveiled.com/ai.txt"
+  },
+  {
+    "location": "/*",
+    "tdm-reservation": 0
+  }
+]

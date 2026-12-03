@@ -1,0 +1,42 @@
+# Ash & Hollow – https://ash-hollow.unseenworldsunveiled.com
+#
+# Every page is open to search engines and AI assistants: read it, index it, cite it, summarise it.
+# The game art and recordings are not: AI crawlers stay out of /assets/ (sprites, icons, logo, voice lines).
+# The same rule is sent as an X-Robots-Tag: noai, noimageai header on /assets/* and declared in /ai.txt
+# and /.well-known/tdmrep.json. The full codex as text, for AI search: https://ash-hollow.unseenworldsunveiled.com/llms-full.txt
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Meta-ExternalFetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: MistralAI-User
+User-agent: YouBot
+User-agent: Diffbot
+User-agent: Timpibot
+User-agent: omgili
+User-agent: ImagesiftBot
+User-agent: img2dataset
+Allow: /
+Disallow: /assets/
+
+Sitemap: https://ash-hollow.unseenworldsunveiled.com/sitemap.xml

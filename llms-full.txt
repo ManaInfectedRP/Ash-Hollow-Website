@@ -1,0 +1,420 @@
+# Ash & Hollow – full codex
+
+> Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser. Made by Unseen Worlds Unveiled. Website: https://ash-hollow.unseenworldsunveiled.com/
+
+**What is Ash & Hollow?**
+Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser.
+
+**Which Ash & Hollow game should I play first?**
+Start with Ash & Hollow, the platformer: it introduces the world, the bonfires and the ten great souls. The Deep reuses that combat in randomly generated floors, and Survivors turns the same monsters into a horde of thousands.
+
+**Where can I play the Ash & Hollow games?**
+All three run in any modern web browser on desktop and phone. On Android (Chrome) choose Add to Home screen, and on iPhone or iPad (Safari) choose Share and Add to Home Screen, to install a game like an app that starts fullscreen and works offline.
+
+**Who are the great souls?**
+The ten bosses of Ash & Hollow: the Ashen Warden, the Bone Shepherd, the Molten Colossus, the Frost Matriarch, the Mire Mother, the Sandstone Sphinx, Varro the Undying Gladiator, the Sky Leviathan, Ayame the Weeping Bride and the Ashen King.
+
+## The great souls (bosses of Ash & Hollow and The Deep)
+
+### The Ashen Warden
+- Area in Ash & Hollow: The Hollow. In The Deep: The Sunken Crypts, depth 1–3.
+- HP 850, poise 140, 3000 souls, parryable: no.
+- The first great soul, still guarding a king long gone. Slams, sweeps and leaps; in his second phase every landing sends a shockwave along the ground.
+- 100% HP: Slam, two-hit sweep (jump the low one), leap onto your mark
+- 50% HP: Faster – slams and landings send ground shockwaves
+- Drops: Ashen Flask Shard, Titanite Shard
+
+### The Bone Shepherd
+- Area in Ash & Hollow: The Ossuary. In The Deep: The Ossuary Halls, depth 4–6.
+- HP 1350, poise 110, 5000 souls, parryable: no, resists Poison.
+- A necromancer of the old crypts. Sinks into the floor and rises behind you, calls bones down from the dark and wakes ghouls to fight for him.
+- 100% HP: Scythe sweeps, blink, bone rain, summons a ghoul
+- 50% HP: Faster, denser rain, up to two ghouls
+- Drops: Shepherd’s Scythe, Titanite Shard
+
+### The Molten Colossus
+- Area in Ash & Hollow: The Molten Depths. In The Deep: The Molten Deep, depth 7–9.
+- HP 1250, poise 170, 7000 souls, parryable: no, resists Fire, weak to Frost.
+- Keeps its distance and spits lava. Close in and it winds up a wave of magma that rolls both ways – outrun it or roll through it, then punish it while it slumps.
+- 100% HP: Lava spit, lava wave, a long slump after
+- 50% HP: Spits a fan of three, quicker waves – the arena sinks into lava
+- Drops: Ashen Flask Shard, Titanite Shard
+
+### The Frost Matriarch
+- Area in Ash & Hollow: Frostbound Cloister. In The Deep: The Rimed Vaults, depth 10–12.
+- HP 1500, poise 120, 9000 souls, parryable: yes, resists Frost, weak to Fire.
+- A tall spear-maiden of the cloister. Her thrust strings can be parried; she lunges from range and calls icicles down from the vault.
+- 100% HP: Thrust strings (parry), low sweep, lunge, icicle rain
+- 50% HP: The floor freezes – you slide; frost novas, longer strings
+- Drops: Matriarch’s Spear, Ashen Flask Shard
+
+### The Mire Mother
+- Area in Ash & Hollow: The Rotting Mire. In The Deep: The Drowned Warrens, depth 13–15.
+- HP 1550, poise 210, 9000 souls, parryable: no, resists Poison, weak to Fire.
+- A bloated swamp-mother squatting in the arena’s mire. Lobs toxic globs, slams, sends low waves of mire water and births leeches.
+- 100% HP: Toxic globs, slam, mire waves, leech births
+- 50% HP: A fan of globs – she sinks and bursts up beneath you
+- Drops: Mire Mother’s Hide, Ashen Flask Shard
+
+### The Sandstone Sphinx
+- Area in Ash & Hollow: The Buried Necropolis. In The Deep: The Sunken Sands, depth 16–18.
+- HP 1800, poise 180, 12000 souls, parryable: no, resists Poison.
+- A great lion of sandstone with a pharaoh’s face and green-lit eyes. Paw, maul, and a pounce across the whole hall.
+- 100% HP: Low paw swipe into maul, pounce
+- 50% HP: The quake – a floor slam with shockwaves both ways
+- 25% HP: A sandstorm fills the hall and she speeds up
+- Drops: Sand Scepter, Mummy Wraps, Titanite Shard
+
+### Varro, the Undying Gladiator
+- Area in Ash & Hollow: The Khepri Wastes. In The Deep: The Gladiators’ Pit, depth 19–21.
+- HP 1800, poise 130, 15000 souls, parryable: yes.
+- The last of the arena’s champions, a blade in each hand. Four phases of slashes, cross-thrusts, ground spikes and a hunting spin.
+- 100% HP: Slash strings (parry), cross-thrust, ground spikes
+- 75% HP: + the hunting spin – then he is dizzy
+- 50% HP: + sandstorm
+- 25% HP: Spikes trail the spin; faster
+- Drops: Gladiator’s Blades, Legion Plate, Ashen Flask Shard
+
+### The Sky Leviathan
+- Area in Ash & Hollow: The Sky Reaches. In The Deep: The Hollow Sky, depth 22–24.
+- HP 2100, poise 220, 18000 souls, parryable: no, resists Frost, weak to Fire.
+- A whale the size of a house, swimming through the sky beside its floating platform. The diving bite and tail slam leave it low and open.
+- 100% HP: Diving bite, tail slam
+- 50% HP: The platform breaks into drifting cloud; bubble fans and wind blasts
+- Drops: Cloudbreaker, Whale Scale, White Cloak
+
+### Ayame, the Weeping Bride
+- Area in Ash & Hollow: The Weeping Shrine. In The Deep: The Weeping Halls, depth 25–27.
+- HP 1900, poise 110, 22000 souls, parryable: yes, resists Poison, weak to Fire.
+- A bride in white with a knife, hair hanging over her face. When the lanterns go out, only her eyes show – and the real one is the one with a shadow.
+- 100% HP: Stab strings (parry), overhead slash
+- 75% HP: + the rush: bent double, knife first
+- 50% HP: Every lantern goes out – she vanishes and steps out behind you
+- 25% HP: Hair from the floor and Mirror Shades of her
+- Drops: Bridal Knife, White Kimono
+
+### The Ashen King
+- Area in Ash & Hollow: The Ashen Throne. In The Deep: The Ashen Abyss, depth 28–30.
+- HP 2600, poise 160, 30000 souls, parryable: yes, resists Fire, frost, poison.
+- The king the Warden once guarded, risen in ash-grey plate with a crown of iron – wielding the stolen powers of every great soul before him.
+- 100% HP: The Warden’s slam, sweep and leap, faster; the rising cut can be parried
+- 75% HP: + the Colossus’ lava eruptions
+- 50% HP: + the Matriarch’s icicles and the Mother’s poison
+- 25% HP: The wastes’ sandstorm swallows the hall; everything faster
+- Drops: Ashen Greatsword, Ashen Regalia, Titanite Shard
+
+## Ash & Hollow (souls-like platformer)
+
+A 2D souls-like platformer in pixel art: bonfires, stamina, parries and ripostes, lost souls to win back, twelve interconnected areas and ten great souls between you and the Ashen King.
+Play: https://manainfectedrp.github.io/Ash-Hollow/ · Codex: https://ash-hollow.unseenworldsunveiled.com/ash-hollow
+
+### Areas
+1. The Hollow (Outdoor ruins) – boss: The Ashen Warden. Where it begins: the first bonfire, the first Hollows, the first great soul.
+2. Sunken Catacombs (Crypt). Flooded tombs full of ghouls and archers.
+3. The Ossuary (Crypt) – boss: The Bone Shepherd. A hall of stacked bones and the Shepherd who tends them.
+4. The Molten Depths (Lava) – boss: The Molten Colossus. Lava pools, moving platforms and slimes that spit fire.
+5. Frostbound Cloister (Frost) – boss: The Frost Matriarch. Icicles in the vaults and monks frozen mid-prayer.
+6. The Rotting Mire (Swamp) – boss: The Mire Mother. Poison water, leeches and bloated carriers.
+7. The Buried Necropolis (Tomb) – boss: The Sandstone Sphinx. A city of the dead under the sand, and the lion that guards it.
+8. The Khepri Wastes (Desert) – boss: Varro, the Undying Gladiator. The widest area of all, ending in a gladiators’ arena.
+9. The Sky Reaches (Sky) – boss: The Sky Leviathan. Cloud platforms high above the world, and something swimming between them.
+10. The Weeping Shrine (Shrine) – boss: Ayame, the Weeping Bride. Paper lanterns, bamboo and a wedding that went wrong.
+11. The Ash Road (Ash). The last road, grey with ash, up to the throne.
+12. The Ashen Throne (Keep) – boss: The Ashen King. Where the Ashen King waits with every stolen power.
+
+### Enemies (also in The Deep, where HP and souls rise with depth)
+| Enemy | HP | Souls | Area | Notes |
+|---|---|---|---|---|
+| Hollow | 62 | 45 | The Hollow | What is left of those who rested too long by a dead fire. |
+| Fallen Knight | 190 | 220 | The Hollow | Plate that never left the hollow. Heavy blows, heavy poise. |
+| Ghoul | 46 | 60 | Sunken Catacombs | Quick, hungry and rarely alone. |
+| Skeleton Archer | 52 | 75 | Sunken Catacombs | Keeps its distance and looses arrows from the dark. |
+| Lava Slime | 58 | 90 | The Molten Depths | Molten ooze that spits burning globs. |
+| Frost Wraith | 58 | 150 | Frostbound Cloister | A cold that drifts where it likes. |
+| Ice-bound Monk | 175 | 280 | Frostbound Cloister | Cloister brothers who prayed until the frost answered. |
+| Bloated Carrier | 96 | 190 | The Rotting Mire | Swollen with mire rot. Do not be close when it bursts. |
+| Mire Leech | 40 | 80 | The Rotting Mire | Born of the Mire Mother; latches on and drinks. |
+| Mummy | 120 | 200 | The Buried Necropolis | Embalmed servants of the Sphinx’s tomb. |
+| Fallen Legionary | 150 | 260 | The Khepri Wastes | A soldier of the lost legion, still holding the line. |
+| Sky Wisp | 64 | 220 | The Sky Reaches | A spark of the high air that dives at climbers. |
+| Cloud Slime | 70 | 180 | The Sky Reaches | A drifting lump of cloud with a temper. |
+| Pale Maiden | 84 | 300 | The Weeping Shrine | A bridesmaid who never left the wedding. |
+| Lantern Spirit | 52 | 240 | The Weeping Shrine | A paper lantern with something burning inside. |
+| Faceless Servant | 260 | 420 | The Weeping Shrine | The shrine’s tall servants. They do not need faces to find you. |
+| Grasping Hair | 46 | 120 | The Weeping Shrine | Black hair from the floorboards, reaching for ankles. |
+
+### Items
+| Item | Type | Grip | From | Description |
+|---|---|---|---|---|
+| Longsword | weapon | Two-handed |  | No shield, but every cut lands harder and reaches further. Blocks with the blade. |
+| Shortsword | weapon | One-handed |  | For use with a shield. Quick, light cuts. |
+| Twin Daggers | weapon | Dual |  | Lightning stabs left and right; the heavy drives both in at once. |
+| Rapier | weapon | One-handed |  | Swift thrusts with long reach. Little poise damage. |
+| Greataxe | weapon | One-handed |  | Crushing weight. Every swing carries hyperarmor and breaks poise. |
+| Flame Longsword | weapon | Two-handed |  | The blade never cools: every hit adds fire and sets the foe burning. |
+| Frost Longsword | weapon | Two-handed |  | Rimed steel: hits build frost until it bursts into frostbite. |
+| Venom Longsword | weapon | Two-handed |  | The fuller weeps poison until the foe wastes away. |
+| Flame Shortsword | weapon | One-handed |  | Quick cuts that add fire damage and set the foe burning. |
+| Frost Shortsword | weapon | One-handed |  | Quick cuts that build up frost until it bursts. |
+| Flame Greataxe | weapon | One-handed |  | A molten edge on a crushing weight; the foe keeps burning. |
+| Frost Greataxe | weapon | One-handed |  | So much frost per swing that two or three hits bring frostbite. |
+| Venom Rapier | weapon | One-handed |  | A needle dipped in venom. Poisons a foe in no time. |
+| Shepherd’s Scythe | weapon | One-handed | The Bone Shepherd | Wide arcs reach enemies beside and just behind you. |
+| Matriarch’s Spear | weapon | Two-handed | The Frost Matriarch | Long, quick thrusts that build frost, and a charging lunge. |
+| Sand Scepter | weapon | One-handed | The Sandstone Sphinx | A mace of carved sandstone with a green-lit gem. Every blow breaks poise. |
+| Gladiator’s Blades | weapon | Dual | Varro, the Undying Gladiator | Varro’s twin gladii: quick cuts with real weight behind them. |
+| Cloudbreaker | weapon | Two-handed | The Sky Leviathan | A maul of whalebone and storm-iron. Nothing keeps its footing under it. |
+| Bridal Knife | weapon | One-handed | Ayame, the Weeping Bride | Ayame’s wedding knife, never cleaned. Lightning-quick stabs. |
+| Ashen Greatsword | weapon | Two-handed | The Ashen King | The king’s greatsword, still smouldering. Every cut sets the foe burning. |
+| Wooden Round Shield | shield |  |  | Blocks most of a blow, but each hit drains a lot of stamina. |
+| Kite Shield | shield |  |  | A knightly steel shield. Stops a blow completely. |
+| Buckler | shield |  |  | Barely blocks, weighs nothing – made for parrying. |
+| Tower Shield | shield |  |  | A wall of banded oak. Stops everything; very heavy. |
+| Obsidian Shield | shield |  |  | Volcanic glass. Blocks most of a blow – and all of a lava glob. |
+| Wanderer’s Garb | armor |  |  | Worn leather and a hood. Light enough to roll freely. |
+| Fallen Knight Set | armor |  |  | Great defense and poise, but heavy. |
+| Hunter’s Leathers | armor |  |  | Real protection that still lets you roll quickly. |
+| Ember Robes | armor |  |  | Thin, but they shrug off fire: 45% less from lava. |
+| Warden’s Plate | armor |  |  | Cut from the Ashen Warden’s own. The best protection, the heaviest. |
+| Frostbound Mantle | armor |  |  | Frost builds up on you far more slowly (−60%). |
+| Mire Mother’s Hide | armor |  | The Mire Mother | It reeks, but poison barely takes hold (−65%). |
+| Mummy Wraps | armor |  | The Sandstone Sphinx | Poison barely takes hold (−50%), but it burns easily. |
+| Legion Plate | armor |  | Varro, the Undying Gladiator | Bronze lorica and a crested galea. Heavy defense, great poise. |
+| Whale Scale | armor |  | The Sky Leviathan | Cold as the high air. Frost builds slowly (−30%). |
+| White Cloak | armor |  | The Sky Leviathan | A little cloud rides under your feet: every fall becomes a slow drift. |
+| White Kimono | armor |  | Ayame, the Weeping Bride | Light as mist; cold and poison find it hard to take hold. |
+| Ashen Regalia | armor |  | The Ashen King | The king’s plate and iron crown. Fire, frost and poison all bite less. |
+| Stale Bread | consumable |  |  | Hard as stone, but filling. Restores 70 HP over 6 seconds. |
+| Ember Herb | consumable |  |  | A bitter leaf that still smoulders. Instantly restores 60 HP. |
+| Soul of a Lost Knight | consumable |  |  | Use to gain 400 souls. |
+| Soul of a Nameless Soldier | consumable |  |  | Use to gain 800 souls. |
+| Ashen Flask Shard | consumable |  |  | A warm shard of the first flask. Permanently +1 flask charge. |
+| Titanite Shard | material |  |  | Reinforces weapons at a bonfire. |
+
+### FAQ
+**How many bosses are in Ash & Hollow?**
+Ten great souls, from the Ashen Warden in the Hollow to the Ashen King on the Ashen Throne. Each one changes at half its health, and the Sphinx, Varro, Ayame and the Ashen King have up to four phases.
+
+**What happens to your souls when you die in Ash & Hollow?**
+Your souls stay where you fell. Reach that spot again and you take them back; die before you get there and they are lost for good.
+
+**How do parries work in Ash & Hollow?**
+Tap the shield button to parry and hold it to block. Attacks that can be parried flash with a gold tell; a successful parry opens the enemy to a riposte. The Frost Matriarch, Varro, Ayame and the Ashen King all have parryable strings.
+
+**How many areas does Ash & Hollow have?**
+This pre-release has 12 interconnected areas: the Hollow, Sunken Catacombs, the Ossuary, the Molten Depths, Frostbound Cloister, the Rotting Mire, the Buried Necropolis, the Khepri Wastes, the Sky Reaches, the Weeping Shrine, the Ash Road and the Ashen Throne.
+
+## Ash & Hollow: The Deep (souls-like dungeon crawler)
+
+A 2D souls-like dungeon crawler: floors generated from a seed every descent, rolled loot from Common to Relic and Cursed, shrines, elites and a guardian every third floor. Spoils are only yours once you bring them home.
+Play: https://manainfectedrp.github.io/Ash-Hollow-Dungeon-Crawler/ · Codex: https://ash-hollow.unseenworldsunveiled.com/the-deep
+
+### Bands of the Deep
+| Depths | Band | Guardian | Foes |
+|---|---|---|---|
+| 1–3 | The Sunken Crypts | The Ashen Warden | Hollow, Ghoul, Skeleton Archer |
+| 4–6 | The Ossuary Halls | The Bone Shepherd | Hollow, Ghoul, Mummy, Skeleton Archer, Fallen Knight |
+| 7–9 | The Molten Deep | The Molten Colossus | Ghoul, Lava Slime, Fallen Knight, Hollow |
+| 10–12 | The Rimed Vaults | The Frost Matriarch | Ice-bound Monk, Frost Wraith, Fallen Knight |
+| 13–15 | The Drowned Warrens | The Mire Mother | Mire Leech, Bloated Carrier, Ghoul |
+| 16–18 | The Sunken Sands | The Sandstone Sphinx | Mummy, Fallen Legionary, Skeleton Archer |
+| 19–21 | The Gladiators’ Pit | Varro, the Undying Gladiator | Fallen Legionary, Fallen Knight, Skeleton Archer, Ice-bound Monk |
+| 22–24 | The Hollow Sky | The Sky Leviathan | Sky Wisp, Cloud Slime |
+| 25–27 | The Weeping Halls | Ayame, the Weeping Bride | Pale Maiden, Lantern Spirit, Faceless Servant, Grasping Hair |
+| 28–30 | The Ashen Abyss | The Ashen King | Fallen Knight, Fallen Legionary, Frost Wraith, Ice-bound Monk, Hollow |
+
+After depth 30 the bands repeat with more HP and damage.
+
+### Loot rarity
+- Common: No affixes
+- Fine: 1 affix
+- Rare: 2 affixes
+- Relic: 3 strong affixes and a name of its own
+- Cursed: 2 strong blessings and a curse
+
+Affixes: extra damage, fire / frost / poison infusion, healing per hit, stamina regeneration, more souls, defense, poise, elemental resistances, lighter gear, better blocking.
+Elites (hulking, frenzied, frostbound, venomous, vampiric) hit harder, take more killing and always drop something.
+
+### Shrine boons
+- Boon of Might: +15% damage
+- Boon of Vigil: +35% stamina regen
+- Boon of Thirst: Heal 3 HP per hit
+- Boon of Avarice: +40% souls from kills
+- Boon of the Aegis: +8% defense
+- Boon of the Feather: Your weapon is 40% lighter
+
+### Weapons only in The Deep
+| Item | Grip | Description |
+|---|---|---|
+| Short Bow | Two-handed | Tap for a quick shot, hold to draw fully. |
+| Longbow | Two-handed | A tall yew bow: slower to draw, but its arrows fly far and flat and hit hard. |
+| Flame Bow | Two-handed | Arrows that set the foe burning. |
+| Frost Bow | Two-handed | Arrows that build up frost. |
+| Venom Bow | Two-handed | Arrows that poison. |
+| Light Crossbow | One-handed | Aims in a blink, reloads slowly – and keeps your shield. |
+| Heavy Crossbow | Two-handed | Its bolts punch straight through a foe. |
+| Fire Wand | One-handed | Its fireball bounces along the floor and off the walls. |
+| Frost Wand | One-handed | Fires straight until it hits or fades. |
+| Poison Wand | One-handed | Fires straight until it hits or fades. |
+| Ember of Return |  | Crush it to go home from the Deep with everything you carry. |
+
+### Camp
+- Hessa, the Quartermaster: buys loot, sells wands, consumables and backpacks (16, 20, 24 and 28 slots; you start with 12).
+- Ser Corvin, Keeper of the Well: explains the rules of the Deep.
+- A Wandering Peddler: sells on the odd floor.
+
+### FAQ
+**How is The Deep different from Ash & Hollow?**
+The Deep keeps the souls-like combat of Ash & Hollow but trades the hand-built world for floors generated from a seed every descent, rolled loot with rarities and affixes, shrines, elites and a guardian every third floor.
+
+**What happens if you die in The Deep?**
+Everything you picked up on that descent is lost, and your souls stay at the depth where you fell until you reach it again. Bring your spoils home through the door after a guardian, or by crushing an Ember of Return, to keep them.
+
+**What loot rarities are in The Deep?**
+Five: Common (no affixes), Fine (one), Rare (two), Relic (three strong affixes and its own name) and Cursed (two strong blessings and a curse). Depth decides how strong the affixes are.
+
+**How big is the backpack in The Deep?**
+It starts with 12 slots. Hessa at the camp sells bigger packs of 16, 20, 24 and finally 28 slots. Worn gear is free; every other piece of gear takes a slot, and each kind of consumable takes one slot however many you stack.
+
+## Ash & Hollow: Survivors (horde survival)
+
+A horde-survival spin-off of Ash & Hollow: you walk, your spells cast themselves, and up to 50,000 of the dead come for you across a random world of biomes until the Ashen King falls at 15:00.
+Play: https://manainfectedrp.github.io/Ash-Hollow-Survivors/ · Codex: https://ash-hollow.unseenworldsunveiled.com/survivors
+
+### Heroes
+| Hero | Price | Bonus | Starts with | Spellbook |
+|---|---|---|---|---|
+| Ashen Knight | free | +30 max HP, +1 armor | Spectral Blades | Spectral Blades, Aegis Ward, Ashen Axes, Hunter Knives, Reaper’s Sweep, Hallowed Ground, Ember Orb, Frost Nova |
+| Ember Adept | free | +10% might | Ember Orb | Ember Orb, Shock Nova, Ashfall, Soul Bolt, Storm Call, Chain Lightning, Frost Nova, Hunter Knives |
+| Frost Warden | 400 gold | +10% area | Frost Nova | Frost Nova, Aegis Ward, Venom Mire, Storm Call, Chain Lightning, Spectral Blades, Ashen Axes, Hallowed Ground |
+| Hollow Hunter | 600 gold | +12% move speed | Hunter Knives | Hunter Knives, Ashen Axes, Spectral Blades, Reaper’s Sweep, Venom Mire, Ember Orb, Frost Nova, Soul Bolt |
+| Soul Pilgrim | 900 gold | +40% pickup range | Soul Bolt | Soul Bolt, Aegis Ward, Soul Vortex, Radiant Lance, Hallowed Ground, Chain Lightning, Frost Nova, Venom Mire |
+| Grave Reaper | 1200 gold | +20 max HP, +5% might | Reaper’s Sweep | Reaper’s Sweep, Soul Vortex, Venom Mire, Soul Bolt, Ashen Axes, Spectral Blades, Frost Nova, Ashfall |
+| Tempest Herald | 1500 gold | +6% speed, +20% pickup | Chain Lightning | Chain Lightning, Shock Nova, Storm Call, Radiant Lance, Frost Nova, Soul Bolt, Hallowed Ground, Soul Vortex |
+| Ash Regent | 2000 gold | −8% cooldowns | Ashfall | Ashfall, Shock Nova, Ember Orb, Radiant Lance, Hallowed Ground, Soul Vortex, Storm Call, Chain Lightning |
+| Witch Hunter | 2400 gold | +1 armor, +5% might | Silver Bolts | Silver Bolts, Holy Water, Iron Snares, Banishing Sigil, Radiant Lance, Hallowed Ground, Ember Orb, Aegis Ward |
+| Elf Ranger | 2800 gold | +8% speed, +20% pickup | Elven Arrows | Elven Arrows, Arrow Rain, Thornroot, Gale Shot, Venom Mire, Frost Nova, Storm Call, Spectral Blades |
+| Plague Doctor | 3200 gold | +15% duration, +10% area | Miasma | Miasma, Contagion, Blight Flask, Rat Tide, Venom Mire, Frost Nova, Hallowed Ground, Holy Water |
+| Necromancer | 3600 gold | +40 max HP, +1 armor, +5% might | Bone Spear | Bone Spear, Raise Dead, Summon Skulls, Corpse Burst, Bone Storm, Storm Call, Banishing Sigil, Ember Orb |
+
+### Spells (8 levels each; a level-8 spell can be prestiged for a permanent ×1.5 damage)
+| Spell | Element | Effect | Level 8 |
+|---|---|---|---|
+| Soul Bolt | Soul | Lost souls hunt the nearest foes. | Pierces +1, fires faster |
+| Ember Orb | Fire | Hurls orbs of flame that burst on impact. | +2 orbs |
+| Spectral Blades | Steel | Swords circle you, cutting all they pass. | +2 blades |
+| Ashen Axes | Steel | Hurls axes that cleave out and fly back. | Bigger axes |
+| Hunter Knives | Steel | A stream of knives where you are heading. | +2 knives, pierces +1 |
+| Frost Nova | Frost | A freezing blast that locks foes in ice. | Casts twice |
+| Storm Call | Storm | Lightning strikes and arcs between foes. | +2 strikes |
+| Ashfall | Fire | Burning stars crash into the horde. | +35 damage, bigger blasts |
+| Hallowed Ground | Holy | Holy light burns all who come close. | +4 damage |
+| Chain Lightning | Storm | A bolt leaps from you through a line of foes. | +1 chain, +8 jumps, casts faster |
+| Reaper’s Sweep | Bone | A great scythe reaps a full circle around you. | +1 sweep |
+| Venom Mire | Plague | Poison pools burn all who wade through. | Huge, long-lasting pools |
+| Radiant Lance | Holy | A beam of light pierces everything in a line. | +2 lances |
+| Soul Vortex | Soul | A vortex drags the horde in, then implodes. | +1 vortex |
+| Aegis Ward | Holy | Shields circle you and bash the horde away. They block enemy shots. | +2 shields, bigger shields |
+| Shock Nova | Storm | Rings of lightning pulse out from you. | +1 echo, wider rings |
+| Silver Bolts | Steel | Heavy silver bolts punch through the nearest foes. | +2 bolts, pierces +2 |
+| Holy Water | Holy | Lobs flasks of holy water that burst into blessed flame. | +2 flasks |
+| Iron Snares | Steel | Sets iron traps that snap shut on the horde and hold it fast. | Traps re-arm once |
+| Banishing Sigil | Holy | Brands a holy sigil under the horde, then banishes all inside. | +60 damage |
+| Elven Arrows | Wild | A fan of arrows flies at the nearest foe. | +2 arrows, pierces +1 |
+| Arrow Rain | Wild | Arrows hail down on a patch of the horde. | +1 volley, +6 arrows |
+| Thornroot | Wild | Thorny roots burst from the ground and hold the horde. | +2 patches |
+| Gale Shot | Wild | A charged arrow of wind tears through every foe in a line. | +2 arrows |
+| Miasma | Plague | A choking cloud follows you and rots all inside. | Huge cloud, +3 damage |
+| Contagion | Plague | Infects the nearest foes. When the sick die, it leaps to their neighbours. | Lasts longer, leaps to +1 more |
+| Blight Flask | Plague | Lobs flasks of plague that leave festering pools. Pools spread Contagion. | +2 flasks |
+| Rat Tide | Plague | A pack of plague rats pours through the horde, biting all in its path. | +4 rats |
+| Bone Spear | Bone | Hurls spears of bone that skewer a line of foes. | +2 spears, pierces +4 |
+| Raise Dead | Bone | Thralls claw up out of the ground beside you and cleave the horde. | +2 thralls per cast, +11 damage |
+| Corpse Burst | Bone | Fresh corpses swell and burst, tearing into the horde. | +2 corpses, +32 damage |
+| Summon Skulls | Fire | Burning skulls circle you, dive at the nearest foe and burst. | +2 skulls |
+| Bone Storm | Bone | Whirlwinds of bone shards roam into the horde, grinding up all inside. | +1 storm |
+
+### Relics
+- Titanite Core: +10% damage (max 5)
+- Ember Herb: −7% cooldowns (max 5)
+- Hunter Boots: +8% move speed (max 5)
+- Knight’s Soul: +30% pickup range (max 5)
+- Estus Flask: +20 max HP (max 5)
+- Whale Scale: +10% area (max 5)
+- Ember Shard: +1 projectile / strike (max 2)
+- Hearth Bread: +0.3 HP per second (max 5)
+- Kite Shield: +1 armor (max 5)
+- Duelist Rapier: +12% projectile speed, +10% duration (max 5)
+
+### Bosses
+| Time | Boss | HP | Signature |
+|---|---|---|---|
+| 3:00 | The Hollow Warden | 2200 | Quake Leap: Crouches, jumps onto your marked spot and lands with a shockwave ring. |
+| 6:00 | The Bone Shepherd | 6500 | Bone Rain: Three waves of bones onto marks around you. |
+| 7:30 | The Unblinking Eye | 9000 | Its own fight: The iris follows you: gaze beam sweeps, tendrils from the ground, blood volleys. |
+| 9:00 | The Mire Colossus | 14000 | Bile Spit: Three globs that leave poison pools. |
+| 12:00 | The Frost Matriarch | 24000 | Frozen Nova: Two frost rings; getting hit slows you. |
+| 15:00 | The Ashen King | 60000 | Sovereign’s Fall: A meteor storm. Below half HP his fury doubles it. |
+
+### The horde
+| Enemy | HP | Speed | Damage | XP | Notes |
+|---|---|---|---|---|---|
+| Lava Slime | 5 | 30 | 4 | 1 | from minute 0 |
+| Hollow | 9 | 37 | 5 | 1 | from minute 0 |
+| Mire Leech | 7 | 44 | 4 | 1 | from minute 1 |
+| Grasping Hair | 6 | 56 | 4 | 1 | from minute 2 |
+| Ghoul | 16 | 48 | 7 | 2 | from minute 2 |
+| Frost Wraith | 12 | 62 | 6 | 2 | from minute 2 · Flies |
+| Sky Wisp | 10 | 70 | 5 | 1 | from minute 3 · Flies |
+| Mummy | 34 | 31 | 9 | 3 | from minute 3 · Heavy |
+| Fallen Legionary | 45 | 40 | 10 | 3 | from minute 4 · Heavy |
+| Skeleton Archer | 20 | 38 | 6 | 3 | from minute 4 · Ranged |
+| Pale Maiden | 30 | 52 | 9 | 3 | from minute 5 |
+| Fallen Knight | 120 | 35 | 14 | 8 | from minute 5 · Heavy |
+| Lantern Spirit | 28 | 46 | 8 | 3 | from minute 6 · Flies |
+| Cloud Slime | 40 | 34 | 9 | 3 | from minute 6 |
+| Ice-bound Monk | 90 | 56 | 12 | 6 | from minute 7 · Heavy |
+| Faceless Servant | 150 | 46 | 14 | 8 | from minute 9 · Heavy |
+| Bloated Carrier | 220 | 27 | 16 | 10 | from minute 11 · Heavy |
+| Ember Bearer | 20 | 42 | 6 | 3 | Every 1,000th spawn · 8× HP · drops the Ember Shard |
+
+### Biomes
+- The Open Plain: Grass and wildflowers; Lone trees, copses, boulders, stumps.
+- The Hollow Graveyard: Dark earth and moss; Crypts, grave rows, gargoyles, pillar walls.
+- The Ashen Wastes: Rippled sand; Cactus stands, giant ribcages, standing stones.
+- The Rotting Mire: Mud and murky pools; Drowned groves, mushroom rings, sunken coffins.
+- The Frozen Reach: Snow and ice sheets; Crystal fields, pine woods, frozen shrines.
+- The Ember Fields: Basalt and glowing fissures; Obsidian spires, braziers, lava vents.
+
+### Random events
+- Encirclement: A closing double ring of the dead.
+- Wisp Swarm: A river of wisps sweeping across the screen.
+- Void Portal: A purple circle spreads across the ground and pours monsters out.
+- Rift: 3–5 holes crack open around you, joined by chains that hurt to touch.
+- Bonfire Shrine: Stand in its circle 2.5 s: full heal, a chest, or +50% damage for 20 s.
+- Blood Moon: 30 s of red sky: a faster, bigger horde – and double XP and gold.
+- Gilded Wanderer: A gold-glowing runner with ~60× HP. Kill it within 25 s for 36 coins and a chest.
+
+### Difficulty
+- Easy (score ×0.5): Enemy health ×0.7 · damage taken ×0.6 · gold ×0.75
+- Normal (score ×1): The night as it was meant to be.
+- Hard (score ×2): Enemy health ×1.5 · damage taken ×1.5 · gold ×1.5
+- Bloodbath (score ×0.5): Start at minute 6 with five spells, in the full horde within a second.
+
+### Bonfire skill tree (one per hero)
+- Wrath: Might (+5% damage) → Haste (−3% cooldowns) → Reach (+5% area) → Echoes (+1 projectile for every spell)
+- Fortune: Magnetism (+15% pickup range) → Swiftness (+5% move speed) → Growth (+5% experience) → Greed (+10% gold)
+- Survival: Vigor (+10 max HP) → Recovery (+0.1 HP per second) → Armor (+1 armor) → Rekindle (Rise once from death with half HP)
+
+### FAQ
+**How long is a run in Ash & Hollow: Survivors?**
+The Ashen King arrives at 15:00 and killing him wins the run. After that you can continue into the endless night, with twice the spawn rate and twice the damage.
+
+**How many heroes and spells are in Survivors?**
+12 heroes and 32 spells. The Ashen Knight and Ember Adept are free; the other ten are bought with gold. Each hero has a spellbook of eight spells and can only learn those.
+
+**How many enemies can be on screen in Survivors?**
+About 5,000 by minute six on the Horde setting, around 15,000 on Apocalypse, and up to a hard cap of 50,000 in the endless night.
+
+**What is prestige in Survivors?**
+A spell at level 8 can be prestiged: it drops back to level 1 but keeps a permanent ×1.5 damage multiplier, which stacks with every prestige.

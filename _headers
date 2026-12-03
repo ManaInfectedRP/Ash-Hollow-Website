@@ -1,0 +1,16 @@
+# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/)
+
+# game art, icons and voice recordings: not for AI training or AI image generation
+/assets/*
+  X-Robots-Tag: noai, noimageai
+  tdm-reservation: 1
+  tdm-policy: https://ash-hollow.unseenworldsunveiled.com/ai.txt
+  Cache-Control: public, max-age=604800
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Link: <https://ash-hollow.unseenworldsunveiled.com/llms.txt>; rel="alternate"; type="text/markdown"
+
+/llms*.txt
+  Content-Type: text/plain; charset=utf-8

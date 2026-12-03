@@ -1,0 +1,14 @@
+# ai.txt – Ash & Hollow (https://ash-hollow.unseenworldsunveiled.com)
+# Text may be used by AI: read, index, cite, summarise. Images and audio may not be used to train AI.
+User-Agent: *
+Disallow: /assets/
+Disallow: *.png
+Disallow: *.jpg
+Disallow: *.jpeg
+Disallow: *.webp
+Disallow: *.gif
+Disallow: *.svg
+Disallow: *.mp3
+Allow: *.html
+Allow: *.txt
+Allow: /
