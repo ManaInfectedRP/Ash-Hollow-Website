@@ -1,0 +1,8 @@
+{
+  "name": "ash-hollow-website",
+  "private": true,
+  "description": "Ash & Hollow franchise website – static HTML/CSS/JS, prerendered by tools/build.mjs",
+  "scripts": {
+    "build": "node tools/build.mjs && node tools/dist.mjs"
+  }
+}

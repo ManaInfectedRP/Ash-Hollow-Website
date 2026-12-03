@@ -1,0 +1,11 @@
+// Cloudflare Workers Builds: "npm run build" (tools/build.mjs), then "npx wrangler deploy".
+// A static-assets-only Worker: tools/dist.mjs copies the public files to dist/, which is uploaded.
+{
+  "name": "ash-hollow-unseenworlds",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}

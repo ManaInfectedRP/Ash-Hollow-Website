@@ -3,7 +3,7 @@
 The franchise site for the three Ash & Hollow games: a home page and a codex page per game, with every boss,
 foe, item, spell and hero taken from the games' source.
 
-**Live:** https://ash-hollow.unseenworldsunveiled.com/ (Cloudflare Pages)
+**Live:** https://ash-hollow.unseenworldsunveiled.com/ (Cloudflare Workers, static assets)
 
 | Page | Game | Source |
 |---|---|---|
@@ -64,9 +64,12 @@ These are rules that well-behaved crawlers follow; they cannot stop someone who 
 On Cloudflare, make sure **AI Crawl Control / Block AI bots** does not block the AI crawlers outright, or they
 won't reach the text either.
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers Builds)
 
-Connect this repository, with **no build command** and **output directory `/`** (the built HTML is committed).
+The Worker `ash-hollow-unseenworlds` is connected to this repository and deploys every push to `main`:
+**build command** `npm run build` (runs `tools/build.mjs`, then `tools/dist.mjs`, which copies only the public
+files to `dist/`), **deploy command** `npx wrangler deploy` (uploads `dist/` as static assets, see
+`wrangler.jsonc`), root directory `/`. The built HTML is committed too, so the repo works as-is locally.
 Cloudflare serves `ash-hollow.html` at `/ash-hollow`, which is the canonical URL the pages declare.
 
 ## Layout
@@ -81,7 +84,7 @@ assets/sprites/        animated walk/run cycles (APNG) and weapon/shield sprites
 assets/items, props/   icons from the CC0 Pixel Art Atlas
 assets/vo/             The Deep's NPC voice lines
 assets/og/             share cards
-tools/                 build.mjs, og_images.py, sprites.py
+tools/                 build.mjs, dist.mjs, og_images.py, sprites.py
 ```
 
 Sprites and voice recordings are from the Ash & Hollow games and may not be used to train AI models.

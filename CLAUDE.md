@@ -1,7 +1,8 @@
 # Ash & Hollow – website
 
 Franchise site for the Ash & Hollow games, live at https://ash-hollow.unseenworldsunveiled.com/
-(Cloudflare Pages, deploys on push to `main`). Plain HTML/CSS/JS + GSAP 3.12.5; no bundler.
+(Cloudflare Workers Builds, Worker `ash-hollow-unseenworlds`: `npm run build` → `dist/`, `npx wrangler deploy`;
+deploys on push to `main`). Plain HTML/CSS/JS + GSAP 3.12.5; no bundler.
 `/update-ashwebsite` (personal skill) syncs the site with the games or adds a new one.
 
 ## The games right now (keep this list current)
