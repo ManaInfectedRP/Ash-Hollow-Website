@@ -185,7 +185,7 @@
     gsap.to('.hero-inner', { yPercent: 25, opacity: 0.1, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hero-cast', { yPercent: -12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
-    // section heads: kicker, carved title, copy
+    // section heads: carved title, copy
     $$('.section-head').forEach((sh) => {
       gsap.from(sh.children, { y: 40, opacity: 0, duration: 1, stagger: 0.1, scrollTrigger: { trigger: sh, start: 'top 85%' } });
     });

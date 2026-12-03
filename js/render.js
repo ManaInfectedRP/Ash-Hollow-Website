@@ -72,13 +72,11 @@
 
   R.dossiers = (mode) =>
     A.BOSSES.map((b, i) => {
-      const where = mode === 'deep' ? `Depth ${b.depth} · ${b.band}` : b.zone;
       const drops = b.drops.map(itemById).filter(Boolean);
       return `<article class="dossier" data-reveal style="--tint:${b.tint}" id="${mode}-${b.key}">
         <div class="stage"><span class="num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
           ${img(A.S + b.key + '.png', b.name, 'data-px="4" data-max="220"').replace('class="pixel"', 'class="pixel float"')}</div>
         <div class="info">
-          <div class="where">${where}</div>
           <h3 class="carved">${b.name}</h3>
           <p class="desc">${b.desc}</p>
           <dl class="stats">

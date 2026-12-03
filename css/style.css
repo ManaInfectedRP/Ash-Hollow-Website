@@ -205,24 +205,11 @@ section.tight { padding-top: clamp(40px, 6vw, 70px); }
   filter: drop-shadow(0 1px 0 #6d4a26) drop-shadow(0 2px 0 #4a3118) drop-shadow(0 8px 18px rgba(0, 0, 0, 0.7));
 }
 
-.kicker {
-  font-family: var(--f-pixel);
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--ember);
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 18px;
-}
-.kicker::before { content: ''; width: 28px; height: 1px; background: currentColor; }
 
 .section-head { margin-bottom: clamp(36px, 5vw, 64px); max-width: 760px; }
 .section-head h2 { font-size: clamp(34px, 5.4vw, 64px); }
 .section-head p { color: var(--muted); font-size: 1.08em; margin: 18px 0 0; }
 .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
-.section-head.center .kicker::after { content: ''; width: 28px; height: 1px; background: currentColor; }
 
 .ornament {
   display: flex;
@@ -378,7 +365,6 @@ section.tight { padding-top: clamp(40px, 6vw, 70px); }
   margin: 0 auto;
   color: var(--text);
 }
-.lore em { color: var(--gold); font-style: normal; }
 .lore .word { display: inline-block; }
 
 /* ---------- game panels on the index ---------- */
@@ -437,7 +423,6 @@ section.tight { padding-top: clamp(40px, 6vw, 70px); }
   color: rgba(233, 196, 141, 0.12);
 }
 .game-copy h3 { font-size: clamp(36px, 5vw, 62px); }
-.game-copy .genre { font-family: var(--f-pixel); font-size: 12px; color: var(--ember); letter-spacing: 0.2em; text-transform: uppercase; }
 .game-copy p { color: var(--muted); }
 .facts { list-style: none; padding: 0; margin: 22px 0 30px; display: grid; gap: 10px; }
 .facts li { display: flex; gap: 12px; align-items: baseline; }
@@ -627,7 +612,6 @@ section.tight { padding-top: clamp(40px, 6vw, 70px); }
   color: rgba(233, 196, 141, 0.08);
 }
 .dossier .info { padding: clamp(22px, 3vw, 36px); }
-.dossier .where { font-family: var(--f-pixel); font-size: 11px; letter-spacing: 0.18em; color: var(--ember); text-transform: uppercase; }
 .dossier h3 { font-size: clamp(26px, 3.2vw, 40px); margin: 6px 0 12px; }
 .dossier .desc { color: var(--muted); margin: 0 0 20px; }
 .phases { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 8px; }
