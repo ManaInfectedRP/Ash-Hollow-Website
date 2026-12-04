@@ -1,8 +1,9 @@
 # Ash & Hollow – website
 
 Franchise site for the Ash & Hollow games, live at https://ash-hollow.unseenworldsunveiled.com/
-(Cloudflare Workers Builds, Worker `ash-hollow-unseenworlds`: `npm run build` → `dist/`, `npx wrangler deploy`;
-deploys on push to `main`). Plain HTML/CSS/JS + GSAP 3.12.5; no bundler.
+(GitHub Pages: `.github/workflows/pages.yml` runs `npm run build` → `dist/` and deploys on every push to `main`;
+custom domain set in the repo's Pages settings, DNS `ash-hollow` CNAME → `manainfectedrp.github.io` at Cloudflare, DNS only).
+GitHub Pages ignores `_headers`, so the `X-Robots-Tag` on `/assets/` is not sent; robots.txt, ai.txt, tdmrep and the meta tag still are. Plain HTML/CSS/JS + GSAP 3.12.5; no bundler.
 `/update-ashwebsite` (personal skill) syncs the site with the games or adds a new one.
 
 ## The games right now (keep this list current)

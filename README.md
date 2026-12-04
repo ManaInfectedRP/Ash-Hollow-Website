@@ -3,7 +3,7 @@
 The franchise site for the four Ash & Hollow games: a home page and a codex page per game, with every boss,
 foe, item, spell and hero taken from the games' source.
 
-**Live:** https://ash-hollow.unseenworldsunveiled.com/ (Cloudflare Workers, static assets)
+**Live:** https://ash-hollow.unseenworldsunveiled.com/ (GitHub Pages)
 
 | Page | Game | Source |
 |---|---|---|
@@ -58,20 +58,22 @@ Text is open: any search engine or AI assistant may read, index, cite and summar
 training or image generation:
 
 - `robots.txt` lets every crawler in, but keeps AI crawlers out of `/assets/`;
-- `_headers` sends `X-Robots-Tag: noai, noimageai` and `tdm-reservation: 1` on `/assets/*`;
+- `_headers` holds `X-Robots-Tag: noai, noimageai` and `tdm-reservation: 1` for `/assets/*` (only on hosts that read it, such as Cloudflare; GitHub Pages does not);
 - `ai.txt`, `.well-known/tdmrep.json` and `<meta name="robots" content="… noimageai">` say the same.
 
 These are rules that well-behaved crawlers follow; they cannot stop someone who ignores them.
-On Cloudflare, make sure **AI Crawl Control / Block AI bots** does not block the AI crawlers outright, or they
-won't reach the text either.
+If the domain is ever proxied through Cloudflare, make sure **AI Crawl Control / Block AI bots** does not block the
+AI crawlers outright, or they won't reach the text either.
 
-## Deploy (Cloudflare Workers Builds)
+## Deploy (GitHub Pages)
 
-The Worker `ash-hollow-unseenworlds` is connected to this repository and deploys every push to `main`:
-**build command** `npm run build` (runs `tools/build.mjs`, then `tools/dist.mjs`, which copies only the public
-files to `dist/`), **deploy command** `npx wrangler deploy` (uploads `dist/` as static assets, see
-`wrangler.jsonc`), root directory `/`. The built HTML is committed too, so the repo works as-is locally.
-Cloudflare serves `ash-hollow.html` at `/ash-hollow`, which is the canonical URL the pages declare.
+`.github/workflows/pages.yml` deploys every push to `main`: `npm run build` (runs `tools/build.mjs`, then
+`tools/dist.mjs`, which copies only the public files to `dist/`), then uploads `dist/` to GitHub Pages.
+The custom domain `ash-hollow.unseenworldsunveiled.com` is set in the repository's Pages settings; at Cloudflare
+(DNS for unseenworldsunveiled.com) `ash-hollow` is a CNAME to `manainfectedrp.github.io`, **DNS only** (grey cloud),
+so GitHub can issue the HTTPS certificate. The built HTML is committed too, so the repo works as-is locally.
+GitHub Pages serves `ash-hollow.html` at `/ash-hollow`, which is the canonical URL the pages declare.
+(`wrangler.jsonc` is left from the earlier Cloudflare Workers deploy.)
 
 ## Layout
 
