@@ -1,6 +1,6 @@
 # Ash & Hollow – website
 
-The franchise site for the three Ash & Hollow games: a home page and a codex page per game, with every boss,
+The franchise site for the four Ash & Hollow games: a home page and a codex page per game, with every boss,
 foe, item, spell and hero taken from the games' source.
 
 **Live:** https://ash-hollow.unseenworldsunveiled.com/ (Cloudflare Workers, static assets)
@@ -11,6 +11,7 @@ foe, item, spell and hero taken from the games' source.
 | `ash-hollow.html` | Ash & Hollow, the souls-like platformer | [ManaInfectedRP/Ash-Hollow](https://github.com/ManaInfectedRP/Ash-Hollow) |
 | `the-deep.html` | Ash & Hollow: The Deep, the dungeon crawler | [ManaInfectedRP/Ash-Hollow-Dungeon-Crawler](https://github.com/ManaInfectedRP/Ash-Hollow-Dungeon-Crawler) |
 | `survivors.html` | Ash & Hollow: Survivors, the horde game | [ManaInfectedRP/Ash-Hollow-Survivors](https://github.com/ManaInfectedRP/Ash-Hollow-Survivors) |
+| `tower-defense.html` | Ash & Hollow: Tower Defense | [ManaInfectedRP/Ash-Hollow-TowerDefense](https://github.com/ManaInfectedRP/Ash-Hollow-TowerDefense) |
 
 Plain HTML, CSS and JavaScript – no framework, no bundler. Motion is [GSAP](https://gsap.com/) 3.12.5
 (ScrollTrigger, Flip) from jsDelivr.
@@ -75,7 +76,7 @@ Cloudflare serves `ash-hollow.html` at `/ash-hollow`, which is the canonical URL
 ## Layout
 
 ```
-index.html, ash-hollow.html, the-deep.html, survivors.html
+index.html, ash-hollow.html, the-deep.html, survivors.html, tower-defense.html
 css/style.css          one stylesheet; colours taken from the logo
 js/data.js             everything the codex shows
 js/render.js           data → HTML (browser and build)

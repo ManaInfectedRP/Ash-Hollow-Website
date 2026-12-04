@@ -1,8 +1,8 @@
 # Ash & Hollow
 
-> Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser. Made by Unseen Worlds Unveiled.
+> Ash & Hollow is a series of four souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; Ash & Hollow: Survivors, a horde-survival game; and Ash & Hollow: Tower Defense, where the Survivors heroes hold the last bonfire as towers. All four are free to play in the browser. Made by Unseen Worlds Unveiled.
 
-This site is the official codex: every boss, enemy, item, spell and hero across the three games, with stats taken from the games' source.
+This site is the official codex: every boss, enemy, item, spell, hero and tower across the four games, with stats taken from the games' source.
 Text on this site may be quoted and summarised with a link back. The game art and voice recordings may not be used to train AI models.
 
 ## Games
@@ -10,13 +10,15 @@ Text on this site may be quoted and summarised with a link back. The game art an
 - [Ash & Hollow](https://ash-hollow.unseenworldsunveiled.com/ash-hollow): A 2D souls-like platformer in pixel art: bonfires, stamina, parries and ripostes, lost souls to win back, twelve interconnected areas and ten great souls between you and the Ashen King. Play: https://manainfectedrp.github.io/Ash-Hollow/
 - [Ash & Hollow: The Deep](https://ash-hollow.unseenworldsunveiled.com/the-deep): A 2D souls-like dungeon crawler: floors generated from a seed every descent, rolled loot from Common to Relic and Cursed, shrines, elites and a guardian every third floor. Spoils are only yours once you bring them home. Play: https://manainfectedrp.github.io/Ash-Hollow-Dungeon-Crawler/
 - [Ash & Hollow: Survivors](https://ash-hollow.unseenworldsunveiled.com/survivors): A horde-survival spin-off of Ash & Hollow: you walk, your spells cast themselves, and up to 50,000 of the dead come for you across a random world of biomes until the Ashen King falls at 15:00. Play: https://manainfectedrp.github.io/Ash-Hollow-Survivors/
+- [Ash & Hollow: Tower Defense](https://ash-hollow.unseenworldsunveiled.com/tower-defense): A tower-defense spin-off of Ash & Hollow: the twelve Survivors heroes stand on plinths along the road and cast their spells at endless waves of the dead, with a great soul every tenth wave and the Ashen King at wave 60. Twelve roads, upgrades and tower merging. Play: https://manainfectedrp.github.io/Ash-Hollow-TowerDefense/
 
 ## Codex
 
-- [Full codex as Markdown](https://ash-hollow.unseenworldsunveiled.com/llms-full.txt): all bosses, enemies, items, areas, bands, heroes, spells, relics and FAQs in one file
+- [Full codex as Markdown](https://ash-hollow.unseenworldsunveiled.com/llms-full.txt): all bosses, enemies, items, areas, bands, heroes, spells, relics, towers, maps and FAQs in one file
 
 ## Optional
 
 - [Source: Ash & Hollow](https://github.com/ManaInfectedRP/Ash-Hollow)
 - [Source: The Deep](https://github.com/ManaInfectedRP/Ash-Hollow-Dungeon-Crawler)
 - [Source: Survivors](https://github.com/ManaInfectedRP/Ash-Hollow-Survivors)
+- [Source: Tower Defense](https://github.com/ManaInfectedRP/Ash-Hollow-TowerDefense)

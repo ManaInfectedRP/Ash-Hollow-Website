@@ -41,6 +41,7 @@
     ['ash-hollow.html', 'Ash & Hollow', 'hollow'],
     ['the-deep.html', 'The Deep', 'deep'],
     ['survivors.html', 'Survivors', 'survivors'],
+    ['tower-defense.html', 'Tower Defense', 'td'],
   ];
   const R = {};
 
@@ -163,7 +164,7 @@
   };
 
   R.spells = () => {
-    const tabs = `<div class="tabs" role="toolbar" aria-label="Filter spells by hero"><button class="tab" data-filter="all" aria-pressed="true">All 32</button>${A.HEROES.map((c) => `<button class="tab" data-filter="${c.id}">${img(A.S + c.sheet + '.png', '')}${c.name.split(' ').pop()}</button>`).join('')}</div>`;
+    const tabs = `<div class="tabs" role="toolbar" aria-label="Filter spells by hero"><button class="tab" data-filter="all" aria-pressed="true">All ${A.SPELLS.length}</button>${A.HEROES.map((c) => `<button class="tab" data-filter="${c.id}">${img(A.S + c.sheet + '.png', '')}${c.name.split(' ').pop()}</button>`).join('')}</div>`;
     const cards = A.SPELLS.map((s) => {
       const who = A.HEROES.filter((c) => c.spells.includes(s.id));
       return `<article class="card spell" data-reveal data-heroes="${who.map((c) => c.id).join(' ')}">
@@ -203,6 +204,59 @@
   R.modes = () => `<table><thead><tr><th>Difficulty</th><th>What changes</th><th>Score</th></tr></thead><tbody>${A.MODES.map((m) => `<tr><td><b>${m.name}</b></td><td>${m.desc}</td><td><span class="chip">${m.score}</span></td></tr>`).join('')}</tbody></table>`;
 
   R.tree = () => A.TREE.map((b) => `<div class="branch" data-reveal><h4>${b.name}</h4>${b.nodes.map(([n, d, ic, key]) => `<div class="node${key ? ' key' : ''}"><span class="ic">${img(A.I + ic + '.png', '')}</span><div><b>${n}</b><span>${d}</span></div></div>`).join('')}</div>`).join('');
+
+  /* ------------------------------------------------------------ Tower Defense */
+  const hero = (id) => A.HEROES.find((c) => c.id === id);
+  const spell = (id) => A.SPELLS.find((s) => s.id === id);
+  const horde = (k) => A.HORDE.find((e) => e.key === k);
+
+  R.towers = () =>
+    A.TOWERS.map((t) => {
+      const c = hero(t.hero);
+      const s = spell(t.spell);
+      return `<article class="card hero-card" data-reveal style="--tint:${c.tint}">
+        <div class="plinth">${img(A.S + c.sheet + '.png', c.name, 'data-px="4" data-max="104"')}
+          <span class="price chip ember">${t.cost} gold</span></div>
+        <div class="body">
+          <h4>${c.name}</h4>
+          <div class="bonus">${glyph(s.el, s.name)} ${s.name}</div>
+          <p>${t.blurb}</p>
+          <dl class="stats"><div><dt>DMG</dt><dd>${t.dmg}</dd></div><div><dt>Range</dt><dd>${t.range}</dd></div><div><dt>Every</dt><dd>${t.cd}s</dd></div></dl>
+          <div class="row"><span class="chip dim">${t.kind}</span>${t.extra ? `<span class="chip">${t.extra}</span>` : ''}</div>
+        </div>
+      </article>`;
+    }).join('');
+
+  R.roads = () =>
+    A.ROADS.map((r) => {
+      const b = A.BIOMES.find((x) => x.name === r.biome);
+      return `<article class="zone" data-reveal style="--tint:${b.tint}">
+        <h4>${r.name}</h4><p>${r.desc}</p>
+        <div class="row"><span class="chip dim">${r.biome}</span><span class="chip blood" title="Danger ${r.danger} of 3">${'☠'.repeat(r.danger)}<span style="opacity:.3">${'☠'.repeat(3 - r.danger)}</span></span></div>
+      </article>`;
+    }).join('');
+
+  R.tdclock = () =>
+    A.TD_BOSSES.map((b) => `
+      <div class="tick" data-reveal>
+        <div class="time">Wave ${b.wave}</div><div class="pip"></div>
+        <div class="portrait">${b.key === 'eye' ? eyeSvg(96) : img(A.S + b.key + '.png', b.name, 'data-px="2" data-max="100"')}</div>
+        <h4>${b.name}</h4><p><span class="chip ember" style="display:inline-block;margin:4px 0 6px">${b.final ? 'Takes every life' : 'Takes 8 lives'}</span><br>Walks behind an escort, with ${enemy(b.minion).name}s at its heels.</p>
+        <p style="margin-top:6px;font-family:var(--f-pixel);font-size:10px;color:var(--gold)">${fmt(b.hp)} HP</p>
+      </div>`).join('');
+
+  R.tdfoes = () =>
+    A.TD_FOES.map(([k, wave]) => {
+      const e = horde(k);
+      const lives = e.xp >= 8 ? 3 : e.xp >= 3 ? 2 : 1;
+      return `<article class="card beast" data-reveal style="--tint:${enemy(k).tint}">
+        <div class="plinth">${img(A.S + k + '.png', e.name, 'data-px="4" data-max="96"')}</div>
+        <h4>${e.name}</h4>
+        <p>On the road from wave ${wave}.</p>
+        <dl class="stats"><div><dt>HP</dt><dd>${e.hp}</dd></div><div><dt>SPD</dt><dd>${e.speed}</dd></div><div><dt>Gold</dt><dd>${e.xp * 2}</dd></div><div><dt>Lives</dt><dd>${lives}</dd></div></dl>
+        ${e.tags ? `<div class="row">${e.tags.filter((t) => t !== 'Ranged').map((t) => `<span class="chip dim">${t}</span>`).join('')}</div>` : ''}
+      </article>`;
+    }).join('');
 
   R.faq = (page) =>
     A.FAQ[page].map(([q, a], i) => `<details class="faq-item" data-reveal${i === 0 ? ' open' : ''}><summary><h3>${q.replace('&', '&amp;')}</h3></summary><p>${a.replace(/&/g, '&amp;')}</p></details>`).join('');

@@ -1,7 +1,8 @@
-/* Ash & Hollow – everything the codex shows, taken from the three games' source.
+/* Ash & Hollow – everything the codex shows, taken from the four games' source.
    Ash & Hollow (platformer):  ManaInfectedRP/Ash-Hollow                 src/game/entities, data/items.ts, world/
    The Deep (dungeon crawler):  ManaInfectedRP/Ash-Hollow-Dungeon-Crawler src/game/dungeon, data/items.ts
-   Survivors:                   ManaInfectedRP/Ash-Hollow-Survivors       src/game/data, weapons/            */
+   Survivors:                   ManaInfectedRP/Ash-Hollow-Survivors       src/game/data, weapons/
+   Tower Defense:               ManaInfectedRP/Ash-Hollow-TowerDefense    src/game/td (towers, maps, waves)   */
 
 window.AH = (function () {
   const S = 'assets/sprites/';
@@ -11,6 +12,7 @@ window.AH = (function () {
     hollow: 'https://manainfectedrp.github.io/Ash-Hollow/',
     deep: 'https://manainfectedrp.github.io/Ash-Hollow-Dungeon-Crawler/',
     survivors: 'https://manainfectedrp.github.io/Ash-Hollow-Survivors/',
+    td: 'https://manainfectedrp.github.io/Ash-Hollow-TowerDefense/',
   };
 
   /* ------------------------------------------------------------------ */
@@ -379,6 +381,55 @@ window.AH = (function () {
     { name: 'Survival', nodes: [['Vigor', '+10 max HP', 'flask'], ['Recovery', '+0.1 HP per second', 'bread'], ['Armor', '+1 armor', 'kite_shield'], ['Rekindle', 'Rise once from death with half HP', 'white_kimono', true]] },
   ];
 
+  /* ------------------------------------------------------------------ */
+  /* Tower Defense: the Survivors heroes stand on plinths and cast their starting spell. */
+  const TOWERS = [
+    { hero: 'hunter', spell: 'knives', kind: 'Shot', cost: 50, dmg: 7, range: 84, cd: 0.42, blurb: 'Cheap and quick. A steady stream of knives.' },
+    { hero: 'knight', spell: 'blades', kind: 'Spin', cost: 60, dmg: 13, range: 44, cd: 0.8, blurb: 'Swords circle the plinth and cut everything close.' },
+    { hero: 'pilgrim', spell: 'bolt', kind: 'Homing shot', cost: 65, dmg: 12, range: 108, cd: 0.75, blurb: 'Homing souls. Long reach, never miss.' },
+    { hero: 'warden', spell: 'frost', kind: 'Nova', cost: 75, dmg: 7, range: 54, cd: 1.6, extra: 'Slows to half speed for 1.8 s', blurb: 'Freezes the road around it: everything walks at half speed.' },
+    { hero: 'ranger', spell: 'arrows', kind: 'Shot', cost: 80, dmg: 11, range: 132, cd: 0.6, blurb: 'The longest bow in the wood.' },
+    { hero: 'adept', spell: 'ember', kind: 'Splash shot', cost: 85, dmg: 16, range: 92, cd: 1.3, extra: 'Bursts in a 26 px blast', blurb: 'Orbs of living flame that burst on the crowd.' },
+    { hero: 'plague', spell: 'miasma', kind: 'Cloud', cost: 90, dmg: 6, range: 82, cd: 2.4, extra: 'A poison cloud that ticks on the road', blurb: 'A poison cloud on the road that eats at whatever walks in.' },
+    { hero: 'witchhunter', spell: 'silver', kind: 'Shot', cost: 95, dmg: 22, range: 104, cd: 1.0, extra: '+75% damage to bosses', blurb: 'Silver for the great souls.' },
+    { hero: 'reaper', spell: 'scythe', kind: 'Spin', cost: 110, dmg: 32, range: 52, cd: 1.7, blurb: 'Great slow sweeps that harvest the whole front rank.' },
+    { hero: 'tempest', spell: 'chain', kind: 'Chain', cost: 120, dmg: 15, range: 96, cd: 1.1, extra: 'Leaps through five foes', blurb: 'Lightning leaps from one of the dead to the next.' },
+    { hero: 'necro', spell: 'bonespear', kind: 'Piercing shot', cost: 130, dmg: 30, range: 112, cd: 1.6, extra: 'Runs through everything in its line', blurb: 'A spear of bone through the whole column.' },
+    { hero: 'regent', spell: 'meteor', kind: 'Meteor', cost: 160, dmg: 58, range: 150, cd: 3.0, extra: 'Falls in a 40 px blast', blurb: 'Calls burning stars down on the dead. Huge reach and blast.' },
+  ];
+
+  /* twelve roads, two in each Survivors biome; danger 1–3 from bot playtests (where a steady defence falls) */
+  const ROADS = [
+    { name: 'The Ashen Road', biome: 'The Open Plain', danger: 3, desc: 'A dirt road winds through the plain to the last bonfire.' },
+    { name: 'Meadow Hook', biome: 'The Open Plain', danger: 2, desc: 'Down from the northern hills and round the meadows.' },
+    { name: 'Crypt Rows', biome: 'The Hollow Graveyard', danger: 3, desc: 'A muddy track between the rows of the old crypts.' },
+    { name: 'Gravedigger’s Spiral', biome: 'The Hollow Graveyard', danger: 3, desc: 'The path spirals in to a fire in the heart of the graveyard.' },
+    { name: 'Dune Switchbacks', biome: 'The Ashen Wastes', danger: 1, desc: 'A stone trail zigzags over the dunes.' },
+    { name: 'Bone Canyon', biome: 'The Ashen Wastes', danger: 2, desc: 'Up out of the south through a canyon of old bones.' },
+    { name: 'Sunken Causeway', biome: 'The Rotting Mire', danger: 2, desc: 'A sand causeway half sunk in the rotting mire.' },
+    { name: 'Leech Fen', biome: 'The Rotting Mire', danger: 3, desc: 'Tight bends through the fen: every tower sees the road twice.' },
+    { name: 'Cinder Pass', biome: 'The Ember Fields', danger: 2, desc: 'Down from the burning north and back up to a fire in the middle.' },
+    { name: 'Obsidian Steps', biome: 'The Ember Fields', danger: 1, desc: 'Steps of black glass climb over the ember fields.' },
+    { name: 'The Frozen Reach', biome: 'The Frozen Reach', danger: 2, desc: 'A frozen trail over the snowfields.' },
+    { name: 'Glacier Steps', biome: 'The Frozen Reach', danger: 1, desc: 'Up from the south, the fire burns on the western glacier.' },
+  ];
+
+  /* a great soul every 10th wave (HP on a road of average length; longer roads bring tougher dead) */
+  const TD_BOSSES = [
+    { key: 'warden', name: 'The Hollow Warden', wave: 10, hp: 2600, minion: 'hollow' },
+    { key: 'shepherd', name: 'The Bone Shepherd', wave: 20, hp: 9704, minion: 'mummy' },
+    { key: 'eye', name: 'The Unblinking Eye', wave: 30, hp: 20965, minion: 'skywisp' },
+    { key: 'colossus', name: 'The Mire Colossus', wave: 40, hp: 36215, minion: 'cloudslime' },
+    { key: 'matriarch', name: 'The Frost Matriarch', wave: 50, hp: 55337, minion: 'maiden' },
+    { key: 'king', name: 'The Ashen King', wave: 60, hp: 125193, minion: 'knight', final: true },
+  ];
+
+  /* the wave each kind of the dead first walks the road (Survivors' horde pools, four waves each) */
+  const TD_FOES = [
+    ['slime', 1], ['hollow', 1], ['leech', 5], ['mummy', 5], ['ghoul', 9], ['hair', 9], ['wraith', 9], ['knight', 10], ['skywisp', 13],
+    ['legionary', 17], ['archer', 17], ['maiden', 21], ['lantern', 25], ['cloudslime', 25], ['monk', 29], ['faceless', 37], ['carrier', 45],
+  ];
+
   /* The Deep's camp voices (recordings from src/assets/vo, script from docs/VOICES.md). */
   const VOICES = {
     hessa: [
@@ -431,9 +482,9 @@ window.AH = (function () {
   /* Questions answered on each page – shown as an FAQ and published as FAQPage structured data. */
   const FAQ = {
     home: [
-      ['What is Ash & Hollow?', 'Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser.'],
-      ['Which Ash & Hollow game should I play first?', 'Start with Ash & Hollow, the platformer: it introduces the world, the bonfires and the ten great souls. The Deep reuses that combat in randomly generated floors, and Survivors turns the same monsters into a horde of thousands.'],
-      ['Where can I play the Ash & Hollow games?', 'All three run in any modern web browser on desktop and phone. On Android (Chrome) choose Add to Home screen, and on iPhone or iPad (Safari) choose Share and Add to Home Screen, to install a game like an app that starts fullscreen and works offline.'],
+      ['What is Ash & Hollow?', 'Ash & Hollow is a series of four souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; Ash & Hollow: Survivors, a horde-survival game; and Ash & Hollow: Tower Defense, where the Survivors heroes hold the last bonfire as towers. All four are free to play in the browser.'],
+      ['Which Ash & Hollow game should I play first?', 'Start with Ash & Hollow, the platformer: it introduces the world, the bonfires and the ten great souls. The Deep reuses that combat in randomly generated floors, Survivors turns the same monsters into a horde of thousands, and Tower Defense sends that horde down a road at the heroes you raise as towers.'],
+      ['Where can I play the Ash & Hollow games?', 'All four run in any modern web browser on desktop and phone. On Android (Chrome) choose Add to Home screen, and on iPhone or iPad (Safari) choose Share and Add to Home Screen, to install a game like an app that starts fullscreen and works offline.'],
       ['Who are the great souls?', 'The ten bosses of Ash & Hollow: the Ashen Warden, the Bone Shepherd, the Molten Colossus, the Frost Matriarch, the Mire Mother, the Sandstone Sphinx, Varro the Undying Gladiator, the Sky Leviathan, Ayame the Weeping Bride and the Ashen King.'],
     ],
     hollow: [
@@ -450,11 +501,19 @@ window.AH = (function () {
     ],
     survivors: [
       ['How long is a run in Ash & Hollow: Survivors?', 'The Ashen King arrives at 15:00 and killing him wins the run. After that you can continue into the endless night, with twice the spawn rate and twice the damage.'],
-      ['How many heroes and spells are in Survivors?', '12 heroes and 32 spells. The Ashen Knight and Ember Adept are free; the other ten are bought with gold. Each hero has a spellbook of eight spells and can only learn those.'],
+      ['How many heroes and spells are in Survivors?', '12 heroes and 33 spells. The Ashen Knight and Ember Adept are free; the other ten are bought with gold. Each hero has a spellbook of eight spells and can only learn those.'],
       ['How many enemies can be on screen in Survivors?', 'About 5,000 by minute six on the Horde setting, around 15,000 on Apocalypse, and up to a hard cap of 50,000 in the endless night.'],
       ['What is prestige in Survivors?', 'A spell at level 8 can be prestiged: it drops back to level 1 but keeps a permanent ×1.5 damage multiplier, which stacks with every prestige.'],
+      ['Does Survivors have achievements?', '39 of them, in six groups: The Night, Slaughter, Great Souls, Power, Omens and The Bonfire. Each one pays gold into the bank when it unlocks, and unlocks are never lost on a death – from Embers Remain for surviving 5 minutes to The Endless Pyre for 25,000,000 kills in total.'],
+    ],
+    td: [
+      ['How does Ash & Hollow: Tower Defense work?', 'The dead walk a road towards the last bonfire in waves. Build the twelve Survivors heroes as towers beside the road; each casts its starting spell at whatever comes in range. Every kill pays gold, and so does every wave you hold.'],
+      ['How many waves and bosses are there?', 'The waves never end. A great soul walks the road every 10th wave – the Hollow Warden at wave 10 up to the Ashen King at wave 60 – and after the King the six come round again, far stronger. Reaching the bonfire costs lives: 1 to 3 for the dead, 8 for a great soul, and all 20 for the King.'],
+      ['How does merging towers work?', 'Pick a tower, press Merge and tap another tower of the same hero with the same number of stars. The two become one tower a star higher: ×1.8 damage, +10% attack speed and +5% range per star, keeping the better upgrades of both. A tower can reach four stars.'],
+      ['How many maps does Tower Defense have?', 'Twelve roads, two in each of the six biomes from Survivors: the Open Plain, the Hollow Graveyard, the Ashen Wastes, the Rotting Mire, the Ember Fields and the Frozen Reach. Each road keeps its own best wave.'],
+      ['What does calling a wave early do?', 'Between waves there is a 15 to 30 second countdown to build in. Calling the next wave early pays bonus gold for every second left on the clock, and the bonus grows with the wave number.'],
     ],
   };
 
-  return { FAQ, VOICES, S, I, PLAY, BOSSES, ENEMIES, ZONES, ITEMS, BANDS, RARITY, BOONS, ELITES, EL, SPELLS, HEROES, RELICS, HORDE, SURV_BOSSES, BIOMES, EVENTS, MODES, TREE };
+  return { FAQ, VOICES, S, I, PLAY, BOSSES, ENEMIES, ZONES, ITEMS, BANDS, RARITY, BOONS, ELITES, EL, SPELLS, HEROES, RELICS, HORDE, SURV_BOSSES, BIOMES, EVENTS, MODES, TREE, TOWERS, ROADS, TD_BOSSES, TD_FOES };
 })();

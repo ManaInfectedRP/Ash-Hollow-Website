@@ -1,15 +1,15 @@
 # Ash & Hollow – full codex
 
-> Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser. Made by Unseen Worlds Unveiled. Website: https://ash-hollow.unseenworldsunveiled.com/
+> Ash & Hollow is a series of four souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; Ash & Hollow: Survivors, a horde-survival game; and Ash & Hollow: Tower Defense, where the Survivors heroes hold the last bonfire as towers. All four are free to play in the browser. Made by Unseen Worlds Unveiled. Website: https://ash-hollow.unseenworldsunveiled.com/
 
 **What is Ash & Hollow?**
-Ash & Hollow is a series of three souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; and Ash & Hollow: Survivors, a horde-survival game. All three are free to play in the browser.
+Ash & Hollow is a series of four souls-like pixel-art games set in one world: Ash & Hollow, a souls-like platformer; Ash & Hollow: The Deep, a souls-like dungeon crawler; Ash & Hollow: Survivors, a horde-survival game; and Ash & Hollow: Tower Defense, where the Survivors heroes hold the last bonfire as towers. All four are free to play in the browser.
 
 **Which Ash & Hollow game should I play first?**
-Start with Ash & Hollow, the platformer: it introduces the world, the bonfires and the ten great souls. The Deep reuses that combat in randomly generated floors, and Survivors turns the same monsters into a horde of thousands.
+Start with Ash & Hollow, the platformer: it introduces the world, the bonfires and the ten great souls. The Deep reuses that combat in randomly generated floors, Survivors turns the same monsters into a horde of thousands, and Tower Defense sends that horde down a road at the heroes you raise as towers.
 
 **Where can I play the Ash & Hollow games?**
-All three run in any modern web browser on desktop and phone. On Android (Chrome) choose Add to Home screen, and on iPhone or iPad (Safari) choose Share and Add to Home Screen, to install a game like an app that starts fullscreen and works offline.
+All four run in any modern web browser on desktop and phone. On Android (Chrome) choose Add to Home screen, and on iPhone or iPad (Safari) choose Share and Add to Home Screen, to install a game like an app that starts fullscreen and works offline.
 
 **Who are the great souls?**
 The ten bosses of Ash & Hollow: the Ashen Warden, the Bone Shepherd, the Molten Colossus, the Frost Matriarch, the Mire Mother, the Sandstone Sphinx, Varro the Undying Gladiator, the Sky Leviathan, Ayame the Weeping Bride and the Ashen King.
@@ -411,10 +411,99 @@ Play: https://manainfectedrp.github.io/Ash-Hollow-Survivors/ · Codex: https://a
 The Ashen King arrives at 15:00 and killing him wins the run. After that you can continue into the endless night, with twice the spawn rate and twice the damage.
 
 **How many heroes and spells are in Survivors?**
-12 heroes and 32 spells. The Ashen Knight and Ember Adept are free; the other ten are bought with gold. Each hero has a spellbook of eight spells and can only learn those.
+12 heroes and 33 spells. The Ashen Knight and Ember Adept are free; the other ten are bought with gold. Each hero has a spellbook of eight spells and can only learn those.
 
 **How many enemies can be on screen in Survivors?**
 About 5,000 by minute six on the Horde setting, around 15,000 on Apocalypse, and up to a hard cap of 50,000 in the endless night.
 
 **What is prestige in Survivors?**
 A spell at level 8 can be prestiged: it drops back to level 1 but keeps a permanent ×1.5 damage multiplier, which stacks with every prestige.
+
+**Does Survivors have achievements?**
+39 of them, in six groups: The Night, Slaughter, Great Souls, Power, Omens and The Bonfire. Each one pays gold into the bank when it unlocks, and unlocks are never lost on a death – from Embers Remain for surviving 5 minutes to The Endless Pyre for 25,000,000 kills in total.
+
+## Ash & Hollow: Tower Defense (tower defense)
+
+A tower-defense spin-off of Ash & Hollow: the twelve Survivors heroes stand on plinths along the road and cast their spells at endless waves of the dead, with a great soul every tenth wave and the Ashen King at wave 60. Twelve roads, upgrades and tower merging.
+Play: https://manainfectedrp.github.io/Ash-Hollow-TowerDefense/ · Codex: https://ash-hollow.unseenworldsunveiled.com/tower-defense
+
+Start with 20 lives and 160 gold. Kills and held waves pay gold; calling a wave early pays a bonus for the time left. Towers have three upgrade tracks (damage +45%, range +12%, speed +14%) of four ranks each and sell back for 70% of what was spent. Two towers of the same hero with the same stars merge into one a star higher (×1.8 damage, +10% attack speed, +5% range per star, up to four stars).
+
+### Hero towers
+| Tower | Spell | Kind | Cost | Damage | Range | Every | Notes |
+|---|---|---|---|---|---|---|---|
+| Hollow Hunter | Hunter Knives | Shot | 50 | 7 | 84 | 0.42 s | Cheap and quick. A steady stream of knives. |
+| Ashen Knight | Spectral Blades | Spin | 60 | 13 | 44 | 0.8 s | Swords circle the plinth and cut everything close. |
+| Soul Pilgrim | Soul Bolt | Homing shot | 65 | 12 | 108 | 0.75 s | Homing souls. Long reach, never miss. |
+| Frost Warden | Frost Nova | Nova | 75 | 7 | 54 | 1.6 s | Slows to half speed for 1.8 s |
+| Elf Ranger | Elven Arrows | Shot | 80 | 11 | 132 | 0.6 s | The longest bow in the wood. |
+| Ember Adept | Ember Orb | Splash shot | 85 | 16 | 92 | 1.3 s | Bursts in a 26 px blast |
+| Plague Doctor | Miasma | Cloud | 90 | 6 | 82 | 2.4 s | A poison cloud that ticks on the road |
+| Witch Hunter | Silver Bolts | Shot | 95 | 22 | 104 | 1 s | +75% damage to bosses |
+| Grave Reaper | Reaper’s Sweep | Spin | 110 | 32 | 52 | 1.7 s | Great slow sweeps that harvest the whole front rank. |
+| Tempest Herald | Chain Lightning | Chain | 120 | 15 | 96 | 1.1 s | Leaps through five foes |
+| Necromancer | Bone Spear | Piercing shot | 130 | 30 | 112 | 1.6 s | Runs through everything in its line |
+| Ash Regent | Ashfall | Meteor | 160 | 58 | 150 | 3 s | Falls in a 40 px blast |
+
+### Maps
+| Road | Biome | Danger | Description |
+|---|---|---|---|
+| The Ashen Road | The Open Plain | 3/3 | A dirt road winds through the plain to the last bonfire. |
+| Meadow Hook | The Open Plain | 2/3 | Down from the northern hills and round the meadows. |
+| Crypt Rows | The Hollow Graveyard | 3/3 | A muddy track between the rows of the old crypts. |
+| Gravedigger’s Spiral | The Hollow Graveyard | 3/3 | The path spirals in to a fire in the heart of the graveyard. |
+| Dune Switchbacks | The Ashen Wastes | 1/3 | A stone trail zigzags over the dunes. |
+| Bone Canyon | The Ashen Wastes | 2/3 | Up out of the south through a canyon of old bones. |
+| Sunken Causeway | The Rotting Mire | 2/3 | A sand causeway half sunk in the rotting mire. |
+| Leech Fen | The Rotting Mire | 3/3 | Tight bends through the fen: every tower sees the road twice. |
+| Cinder Pass | The Ember Fields | 2/3 | Down from the burning north and back up to a fire in the middle. |
+| Obsidian Steps | The Ember Fields | 1/3 | Steps of black glass climb over the ember fields. |
+| The Frozen Reach | The Frozen Reach | 2/3 | A frozen trail over the snowfields. |
+| Glacier Steps | The Frozen Reach | 1/3 | Up from the south, the fire burns on the western glacier. |
+
+### Bosses (every 10th wave; after the Ashen King they return ×2.5 stronger)
+| Wave | Boss | HP | Lives taken |
+|---|---|---|---|
+| 10 | The Hollow Warden | 2600 | 8 |
+| 20 | The Bone Shepherd | 9704 | 8 |
+| 30 | The Unblinking Eye | 20965 | 8 |
+| 40 | The Mire Colossus | 36215 | 8 |
+| 50 | The Frost Matriarch | 55337 | 8 |
+| 60 | The Ashen King | 125193 | all 20 |
+
+### The dead on the road
+| Enemy | From wave | Base HP | Speed | Gold | Lives taken |
+|---|---|---|---|---|---|
+| Lava Slime | 1 | 5 | 30 | 2 | 1 |
+| Hollow | 1 | 9 | 37 | 2 | 1 |
+| Mire Leech | 5 | 7 | 44 | 2 | 1 |
+| Mummy | 5 | 34 | 31 | 6 | 2 |
+| Ghoul | 9 | 16 | 48 | 4 | 1 |
+| Grasping Hair | 9 | 6 | 56 | 2 | 1 |
+| Frost Wraith | 9 | 12 | 62 | 4 | 1 |
+| Fallen Knight | 10 | 120 | 35 | 16 | 3 |
+| Sky Wisp | 13 | 10 | 70 | 2 | 1 |
+| Fallen Legionary | 17 | 45 | 40 | 6 | 2 |
+| Skeleton Archer | 17 | 20 | 38 | 6 | 2 |
+| Pale Maiden | 21 | 30 | 52 | 6 | 2 |
+| Lantern Spirit | 25 | 28 | 46 | 6 | 2 |
+| Cloud Slime | 25 | 40 | 34 | 6 | 2 |
+| Ice-bound Monk | 29 | 90 | 56 | 12 | 2 |
+| Faceless Servant | 37 | 150 | 46 | 16 | 3 |
+| Bloated Carrier | 45 | 220 | 27 | 20 | 3 |
+
+### FAQ
+**How does Ash & Hollow: Tower Defense work?**
+The dead walk a road towards the last bonfire in waves. Build the twelve Survivors heroes as towers beside the road; each casts its starting spell at whatever comes in range. Every kill pays gold, and so does every wave you hold.
+
+**How many waves and bosses are there?**
+The waves never end. A great soul walks the road every 10th wave – the Hollow Warden at wave 10 up to the Ashen King at wave 60 – and after the King the six come round again, far stronger. Reaching the bonfire costs lives: 1 to 3 for the dead, 8 for a great soul, and all 20 for the King.
+
+**How does merging towers work?**
+Pick a tower, press Merge and tap another tower of the same hero with the same number of stars. The two become one tower a star higher: ×1.8 damage, +10% attack speed and +5% range per star, keeping the better upgrades of both. A tower can reach four stars.
+
+**How many maps does Tower Defense have?**
+Twelve roads, two in each of the six biomes from Survivors: the Open Plain, the Hollow Graveyard, the Ashen Wastes, the Rotting Mire, the Ember Fields and the Frozen Reach. Each road keeps its own best wave.
+
+**What does calling a wave early do?**
+Between waves there is a 15 to 30 second countdown to build in. Calling the next wave early pays bonus gold for every second left on the clock, and the bonus grows with the wave number.

@@ -740,6 +740,10 @@ tbody tr:hover { background: rgba(233, 196, 141, 0.04); }
 .hero-card .book { display: flex; gap: 4px; flex-wrap: wrap; margin-top: auto; padding-top: 10px; }
 .hero-card .book .glyph { width: 30px; height: 30px; }
 .hero-card .book .glyph svg { width: 16px; height: 16px; }
+.hero-card .bonus { display: flex; align-items: center; gap: 8px; }
+.hero-card .bonus .glyph { width: 26px; height: 26px; flex: none; }
+.hero-card .bonus .glyph svg { width: 14px; height: 14px; }
+.hero-card .stats + .row { margin-top: auto; }
 .hero-card .book .glyph:first-child { outline: 1px solid var(--gold); outline-offset: 1px; }
 
 /* ---------- survivors boss clock ---------- */

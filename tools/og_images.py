@@ -11,10 +11,11 @@ W, H = 1200, 630
 FONT = next((f for f in (r'C:\Windows\Fonts\palab.ttf', r'C:\Windows\Fonts\georgiab.ttf', '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf') if os.path.exists(f)), None)
 
 CARDS = {
-    'home': (None, 'THREE WAYS INTO THE ASH', (255, 110, 40), ['shepherd', 'matriarch', 'king', 'ayame', 'gladiator']),
+    'home': (None, 'FOUR WAYS INTO THE ASH', (255, 110, 40), ['shepherd', 'matriarch', 'king', 'ayame', 'gladiator']),
     'hollow': (None, 'THE SOULS-LIKE PLATFORMER', (255, 122, 47), ['hollow', 'player-knight_armor', 'warden', 'knight', 'ghoul']),
     'deep': ('THE DEEP', 'SOULS-LIKE DUNGEON CRAWLER', (110, 160, 230), ['npc-corvin', 'mummy', 'mother', 'player-hunter_leathers', 'npc-merchant']),
     'survivors': ('SURVIVORS', 'LAST UNTIL THE KING FALLS', (255, 70, 30), ['ghoul', 'player-ember_robes', 'king', 'player-necromancer_robes', 'slime']),
+    'td': ('TOWER DEFENSE', 'HOLD THE LAST BONFIRE', (255, 150, 60), ['hollow', 'player-ashen_regalia', 'warden', 'player-whale_scale', 'ghoul']),
 }
 
 

@@ -42,13 +42,18 @@ const GAMES = {
     repo: 'https://github.com/ManaInfectedRP/Ash-Hollow-Survivors',
     desc: 'A horde-survival spin-off of Ash & Hollow: you walk, your spells cast themselves, and up to 50,000 of the dead come for you across a random world of biomes until the Ashen King falls at 15:00.',
   },
+  td: {
+    name: 'Ash & Hollow: Tower Defense', alt: 'Tower Defense', genre: ['Tower defense', 'Strategy', 'Pixel art'],
+    repo: 'https://github.com/ManaInfectedRP/Ash-Hollow-TowerDefense',
+    desc: 'A tower-defense spin-off of Ash & Hollow: the twelve Survivors heroes stand on plinths along the road and cast their spells at endless waves of the dead, with a great soul every tenth wave and the Ashen King at wave 60. Twelve roads, upgrades and tower merging.',
+  },
 };
 
 const PAGES = [
   {
     id: 'home', file: 'index.html', path: '/', crumb: 'Home',
-    title: 'Ash & Hollow – Souls-like Pixel-Art Games: Platformer, The Deep & Survivors',
-    desc: 'Ash & Hollow is a series of three free souls-like pixel-art browser games: the platformer, The Deep dungeon crawler and the Survivors horde game. Bosses, foes, items and spells from all three.',
+    title: 'Ash & Hollow – Souls-like Pixel-Art Games: Platformer, Deep, Survivors & TD',
+    desc: 'Ash & Hollow is a series of four free pixel-art browser games: the souls-like platformer, The Deep, Survivors and Tower Defense. Bosses, foes, items, spells and towers from all four.',
   },
   {
     id: 'hollow', file: 'ash-hollow.html', path: '/ash-hollow', crumb: 'Ash & Hollow',
@@ -62,23 +67,30 @@ const PAGES = [
   },
   {
     id: 'survivors', file: 'survivors.html', path: '/survivors', crumb: 'Survivors',
-    title: 'Ash & Hollow: Survivors – 12 Heroes, 32 Spells, Bosses & the Horde',
-    desc: 'Codex for Ash & Hollow: Survivors: all 12 heroes and their spellbooks, 32 spells, 10 relics, the six bosses from 3:00 to the Ashen King at 15:00, the horde, biomes, events and the bonfire skill tree.',
+    title: 'Ash & Hollow: Survivors – 12 Heroes, 33 Spells, Bosses & the Horde',
+    desc: 'Codex for Ash & Hollow: Survivors: all 12 heroes and their spellbooks, 33 spells, 10 relics, the six bosses from 3:00 to the Ashen King at 15:00, the horde, biomes, events and the bonfire skill tree.',
+  },
+  {
+    id: 'td', file: 'tower-defense.html', path: '/tower-defense', crumb: 'Tower Defense',
+    title: 'Ash & Hollow: Tower Defense – 12 Hero Towers, 12 Maps & Bosses',
+    desc: 'Codex for Ash & Hollow: Tower Defense: the 12 hero towers and their spells, 12 roads across six biomes, a great soul every 10th wave, tower merging, upgrades and the dead on the road.',
   },
 ];
 
 // ---------------------------------------------------------------- helpers
 const abs = (p) => SITE + (p.startsWith('/') ? p : '/' + p);
 const attr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const heroName = (id) => A.HEROES.find((c) => c.id === id).name;
+const spellName = (id) => A.SPELLS.find((s) => s.id === id).name;
 const ogImage = (id) => abs(`assets/og/${id}.jpg`);
 const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: PUBLISHER.name, url: PUBLISHER.url };
 const gameId = (id) => `${abs(PAGES.find((p) => p.id === id).path)}#game`;
-const playUrl = { hollow: A.PLAY.hollow, deep: A.PLAY.deep, survivors: A.PLAY.survivors };
+const playUrl = { hollow: A.PLAY.hollow, deep: A.PLAY.deep, survivors: A.PLAY.survivors, td: A.PLAY.td };
 
 function videoGame(id) {
   const g = GAMES[id];
   const page = PAGES.find((p) => p.id === id);
-  const items = id === 'survivors' ? [] : A.ITEMS.filter((i) => id === 'deep' || !i.deep);
+  const items = id === 'survivors' || id === 'td' ? [] : A.ITEMS.filter((i) => id === 'deep' || !i.deep);
   return {
     '@type': 'VideoGame',
     '@id': gameId(id),
@@ -143,7 +155,7 @@ function jsonLd(page) {
   if (page.id === 'home') {
     graph.push({
       '@type': 'VideoGameSeries', '@id': `${SITE}/#series`, name: 'Ash & Hollow', url: `${SITE}/`, description: A.FAQ.home[0][1],
-      genre: ['Souls-like', 'Action RPG', 'Pixel art'], publisher: { '@id': ORG['@id'] }, hasPart: ['hollow', 'deep', 'survivors'].map((id) => ({ '@id': gameId(id) })),
+      genre: ['Souls-like', 'Action RPG', 'Pixel art'], publisher: { '@id': ORG['@id'] }, hasPart: ['hollow', 'deep', 'survivors', 'td'].map((id) => ({ '@id': gameId(id) })),
     });
     graph.push(list('The great souls of Ash & Hollow', abs('/ash-hollow'), A.BOSSES.map((b) => [b.name, b.desc, `hollow-${b.key}`])));
   } else {
@@ -159,6 +171,11 @@ function jsonLd(page) {
     graph.push(list('Heroes in Ash & Hollow: Survivors', url, A.HEROES.map((c) => [c.name, `${c.blurb} Bonus: ${c.bonus}. Starts with ${sp(c.spells[0])}. Spellbook: ${c.spells.map(sp).join(', ')}. Price: ${c.price ? c.price + ' gold' : 'free'}.`])));
     graph.push(list('Spells in Ash & Hollow: Survivors', url, A.SPELLS.map((s) => [s.name, `${s.desc} Level 8: ${s.top}.`])));
     graph.push(list('Bosses in Ash & Hollow: Survivors', url, A.SURV_BOSSES.map((b) => [b.name, `Arrives at ${b.at} with ${b.hp} HP. ${b.sig}: ${b.what}`])));
+  }
+  if (page.id === 'td') {
+    graph.push(list('Hero towers in Ash & Hollow: Tower Defense', url, A.TOWERS.map((t) => [heroName(t.hero), `${spellName(t.spell)} (${t.kind}). ${t.cost} gold, ${t.dmg} damage, range ${t.range}, every ${t.cd} s${t.extra ? '. ' + t.extra : ''}. ${t.blurb}`])));
+    graph.push(list('Maps in Ash & Hollow: Tower Defense', url, A.ROADS.map((r) => [r.name, `${r.biome}, danger ${r.danger} of 3. ${r.desc}`])));
+    graph.push(list('Bosses in Ash & Hollow: Tower Defense', url, A.TD_BOSSES.map((b) => [b.name, `Wave ${b.wave}, ${b.hp} HP; costs ${b.final ? 'every life' : '8 lives'} if it reaches the bonfire.`])));
   }
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 1).replace(/<\//g, '<\\/');
 }
@@ -316,7 +333,7 @@ fs.writeFileSync(
 
 > ${A.FAQ.home[0][1]} Made by ${PUBLISHER.name}.
 
-This site is the official codex: every boss, enemy, item, spell and hero across the three games, with stats taken from the games' source.
+This site is the official codex: every boss, enemy, item, spell, hero and tower across the four games, with stats taken from the games' source.
 Text on this site may be quoted and summarised with a link back. The game art and voice recordings may not be used to train AI models.
 
 ## Games
@@ -324,16 +341,18 @@ Text on this site may be quoted and summarised with a link back. The game art an
 - [Ash & Hollow](${abs('/ash-hollow')}): ${GAMES.hollow.desc} Play: ${A.PLAY.hollow}
 - [Ash & Hollow: The Deep](${abs('/the-deep')}): ${GAMES.deep.desc} Play: ${A.PLAY.deep}
 - [Ash & Hollow: Survivors](${abs('/survivors')}): ${GAMES.survivors.desc} Play: ${A.PLAY.survivors}
+- [Ash & Hollow: Tower Defense](${abs('/tower-defense')}): ${GAMES.td.desc} Play: ${A.PLAY.td}
 
 ## Codex
 
-- [Full codex as Markdown](${SITE}/llms-full.txt): all bosses, enemies, items, areas, bands, heroes, spells, relics and FAQs in one file
+- [Full codex as Markdown](${SITE}/llms-full.txt): all bosses, enemies, items, areas, bands, heroes, spells, relics, towers, maps and FAQs in one file
 
 ## Optional
 
 - [Source: Ash & Hollow](${GAMES.hollow.repo})
 - [Source: The Deep](${GAMES.deep.repo})
 - [Source: Survivors](${GAMES.survivors.repo})
+- [Source: Tower Defense](${GAMES.td.repo})
 `
 );
 
@@ -423,7 +442,24 @@ ${A.MODES.map((m) => `- ${m.name} (score ${m.score}): ${m.desc}`).join('\n')}
 ${A.TREE.map((b) => `- ${b.name}: ${b.nodes.map(([n, d]) => `${n} (${d})`).join(' → ')}`).join('\n')}
 
 ### FAQ
-${faqMd('survivors')}`
+${faqMd('survivors')}
+## Ash & Hollow: Tower Defense (tower defense)
+
+${GAMES.td.desc}
+Play: ${A.PLAY.td} · Codex: ${abs('/tower-defense')}
+
+Start with 20 lives and 160 gold. Kills and held waves pay gold; calling a wave early pays a bonus for the time left. Towers have three upgrade tracks (damage +45%, range +12%, speed +14%) of four ranks each and sell back for 70% of what was spent. Two towers of the same hero with the same stars merge into one a star higher (×1.8 damage, +10% attack speed, +5% range per star, up to four stars).
+
+### Hero towers
+${table(['Tower', 'Spell', 'Kind', 'Cost', 'Damage', 'Range', 'Every', 'Notes'], A.TOWERS.map((t) => [heroName(t.hero), spellName(t.spell), t.kind, t.cost, t.dmg, t.range, `${t.cd} s`, t.extra || t.blurb]))}
+### Maps
+${table(['Road', 'Biome', 'Danger', 'Description'], A.ROADS.map((r) => [r.name, r.biome, `${r.danger}/3`, r.desc]))}
+### Bosses (every 10th wave; after the Ashen King they return ×2.5 stronger)
+${table(['Wave', 'Boss', 'HP', 'Lives taken'], A.TD_BOSSES.map((b) => [b.wave, b.name, b.hp, b.final ? 'all 20' : 8]))}
+### The dead on the road
+${table(['Enemy', 'From wave', 'Base HP', 'Speed', 'Gold', 'Lives taken'], A.TD_FOES.map(([k, w]) => { const e = A.HORDE.find((x) => x.key === k); return [e.name, w, e.hp, e.speed, e.xp * 2, e.xp >= 8 ? 3 : e.xp >= 3 ? 2 : 1]; }))}
+### FAQ
+${faqMd('td')}`
 );
 
 console.log('sitemap.xml, robots.txt, _headers, ai.txt, .well-known/tdmrep.json, llms.txt, llms-full.txt written');
