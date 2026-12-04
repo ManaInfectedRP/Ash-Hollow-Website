@@ -25,6 +25,7 @@ the site's animated APNGs from there.
 - `tools/build.mjs` – `GAMES`, `PAGES`, `playUrl`, the series `hasPart`, JSON-LD item lists, llms.txt / llms-full.txt sections
 - `index.html` – the `#games` cards and the "Four Games" copy
 - `tools/og_images.py` – share card per page
+- `tools/dist.mjs` – the `PUBLIC` list of files copied to `dist/` (a page missing here builds but 404s live)
 - `README.md` – page table; this file – the table above
 
 ## Rules

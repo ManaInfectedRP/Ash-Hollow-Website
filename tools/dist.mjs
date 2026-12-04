@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
 const PUBLIC = [
-  'index.html', 'ash-hollow.html', 'the-deep.html', 'survivors.html',
+  'index.html', 'ash-hollow.html', 'the-deep.html', 'survivors.html', 'tower-defense.html',
   'css', 'js', 'assets', '.well-known',
   '_headers', 'robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'ai.txt',
 ];
