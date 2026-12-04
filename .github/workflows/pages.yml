@@ -27,11 +27,10 @@ jobs:
       # no dependencies: the build is plain Node
       - run: npm run build
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      # v3, not v4: v4 drops dot-folders, and .well-known/tdmrep.json (the no-AI-training declaration) must ship
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-          # keep .well-known/tdmrep.json (the no-AI-training declaration)
-          include-hidden-files: true
 
   deploy:
     needs: build
